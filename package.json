@@ -1,0 +1,26 @@
+{
+  "name": "arpeggeddon",
+  "version": "1.0.0",
+  "description": "Chiptune generator: pick a classic sound chip and a mood, get a new track with era-accurate visuals.",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "node build.js && cp dist/index.html shell/index.html",
+    "start": "npm run build && electron shell",
+    "test": "node build.js && node test/audio.js 7",
+    "package": "npm run build && electron-packager shell Arpeggeddon --platform=linux,win32 --arch=x64 --out=build --asar --overwrite --icon=shell/icon.ico"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/departure-mono": "^5.2.2"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.6.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/d3isui/arpeggeddon.git"
+  }
+}

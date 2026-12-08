@@ -1,0 +1,7 @@
+node_modules/
+build/
+test/*.png
+test/*.txt
+test/engine-v*.js
+shell/index.html
+dist/index.html

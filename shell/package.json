@@ -1,0 +1,1 @@
+{ "name": "arpeggeddon", "productName": "Arpeggeddon", "version": "1.0.0", "description": "Chiptune generator", "main": "main.js", "license": "MIT" }
